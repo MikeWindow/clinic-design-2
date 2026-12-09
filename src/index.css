@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+body {
+  @apply font-sans text-ink bg-ivory antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+section[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+.font-display {
+  letter-spacing: -0.015em;
+}
+
+.organic-blob {
+  border-radius: 62% 38% 46% 54% / 55% 48% 52% 45%;
+}
+
+.organic-blob-alt {
+  border-radius: 54% 46% 38% 62% / 45% 58% 42% 55%;
+}
+
+input[type='date']::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+}
+
+::selection {
+  @apply bg-sage-300/60 text-forest-900;
+}
